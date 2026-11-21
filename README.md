@@ -124,7 +124,7 @@ python -m pytest tests
 
 ## Deliverables & Review Submission
 
-The project deliverables package for the course evaluation is located under `Team_Rescaled_Deliverables/`:
+The project deliverables package for the course evaluation is located under `Team_Neurolytics_Deliverables/`:
 1. `1_Final_One_Pager/`: Course-format one-pager summary.
 2. `2_Code_ipynb/`: Self-contained master Jupyter notebook (`Rescaled_CATE_Uplift_Master.ipynb`).
 3. `3_Dataset/`: Hillstrom trial ($N=64{,}000$) and Criteo sample ($N=200{,}000$).
